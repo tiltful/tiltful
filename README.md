@@ -7,7 +7,7 @@
  <br>
  <img alt="codeSTACKr's GitHub Stats" src="https://komarev.com/ghpvc/?username=tiltful&color=green" />
  <h2 align="center">🧑‍💻 About me</h2>
- I'm a software developer who enjoys turning complex ideas into practical, reliable solutions.<br><br>
+ I'm a software engineer who enjoys turning complex ideas into practical, reliable solutions.<br><br>
  I care about clean architecture, thoughtful engineering, performance, and the details that make software maintainable in the long run. I like understanding systems from the inside out, automating repetitive work, and building tools that solve real problems.<br><br>
  Always curious, always experimenting, and never afraid to dive deep into something unfamiliar.<br><br>
  Outside of code, I'm into video games, anime, music, and the occasional deep dive into random topics. 🎧
