@@ -79,51 +79,7 @@
 </p>
 </details>
 
-<details align="left">
-  <summary><h2><b>🚀My technology stack</b></h2></summary>
-  ⌨️ Programming languages:
-  <p align="center">
-   <a href="https://skillicons.dev">
-     <img src="https://skillicons.dev/icons?i=go,rust,py,ts,cs,cpp&perline=9" alt="programming languages"/>
-  </a>
-  </p>
- 🗃️ Data: 
-    <p align="center">
-    <a href="https://skillicons.dev">
-        <img src="https://skillicons.dev/icons?i=postgres,redis,kafka,cassandra,mongodb,elasticsearch&perline=9" alt="data"/>
-    </a>
-    </p>
- 🧩 IDEs & Code Editors:
- <p align="center">
- <a href="https://skillicons.dev">
-   <img src="https://skillicons.dev/icons?i=idea,visualstudio,neovim,vim&perline=9" alt="IDEs"/>
-  </a>
-</p>
- 🏗️ Infrastructure:
-   <p align="center">
-    <a href="https://skillicons.dev">
-     <img src="https://skillicons.dev/icons?i=docker,kubernetes,terraform,ansible&perline=9" alt="Infrastructure"/>
-    </a>
-   </p>
- 👀 Observability:
-   <p align="center">
-    <a href="https://skillicons.dev">
-     <img src="https://skillicons.dev/icons?i=prometheus,grafana&perline=9" alt="Observability"/>
-    </a>
-   </p>
- 📁 Frameworks:
-  <p align="center">
- <a href="https://skillicons.dev">
-   <img src="https://skillicons.dev/icons?i=actix,fastapi,react,svelte,tailwind,tauri&perline=10" alt="Frameworks"/>
-  </a>
-</p>
-⚙️ Utility:
-   <p align="center">
- <a href="https://skillicons.dev">
-   <img src="https://skillicons.dev/icons?i=git,md,linux,vite,wasm&perline=9" alt="Utility"/>
-  </a>
-</p>
-</details>
+
 
 ## 🍒 Recent Blog Posts
 
