@@ -19,12 +19,7 @@
 
 ## 📌 Pinned
 <p align="center">
- <a href="https://github.com/tiltful/rusty-template"><img src="https://github-readme-stats.vercel.app/api/pin/?username=tiltful&repo=rusty-template&theme=dracula&bg_color=00000000" alt="rusty-template"/></a>
- <a href="https://github.com/tiltful/go-template"><img src="https://github-readme-stats.vercel.app/api/pin/?username=tiltful&repo=go-template&theme=dracula&bg_color=00000000" alt="go-template"/></a>
-</p>
-<p align="center">
- <a href="https://github.com/tiltful/ts-template"><img src="https://github-readme-stats.vercel.app/api/pin/?username=tiltful&repo=ts-template&theme=dracula&bg_color=00000000" alt="ts-template"/></a>
- <a href="https://github.com/tiltful/py-template"><img src="https://github-readme-stats.vercel.app/api/pin/?username=tiltful&repo=py-template&theme=dracula&bg_color=00000000" alt="py-template"/></a>
+ <a href="https://github.com/tiltful/agent-atlas"><img src="https://github-readme-stats.vercel.app/api/pin/?username=tiltful&repo=agent-atlas&theme=dracula&bg_color=00000000" alt="agent-atlas"/></a>
 </p>
 
 ## [🖥 Projects](markdown/my_projects/main.md)
