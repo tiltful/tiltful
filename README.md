@@ -34,71 +34,49 @@
 ## [🔓 OpenSource Soft](markdown/open_soft/main.md)
 
 <details align="left">
-  <summary><h2><b>🚀 My technology stack</b></h2></summary>
-
-  **⌨️ Languages & runtimes**
+  <summary><h2><b>🚀My technology stack</b></h2></summary>
+  ⌨️ Programming languages:
   <p align="center">
-    <img src="https://skillicons.dev/icons?i=go,rust,py,ts,cs,cpp,wasm&perline=9" alt="Go, Rust, Python, TypeScript, C#, C++, WebAssembly"/>
-    <br>
-    <img src="https://img.shields.io/badge/Bun-primary-000000?logo=bun&logoColor=white" alt="Bun"/>
-    <img src="https://img.shields.io/badge/Deno-secondary-000000?logo=deno&logoColor=white" alt="Deno"/>
+   <a href="https://skillicons.dev">
+     <img src="https://skillicons.dev/icons?i=go,rust,py,ts,cs,cpp&perline=9" alt="programming languages"/>
+  </a>
   </p>
-
-  **🧩 Backend & frontend**
+ 🗃️ Data: 
+    <p align="center">
+    <a href="https://skillicons.dev">
+        <img src="https://skillicons.dev/icons?i=postgres,redis,kafka,cassandra,mongodb,elasticsearch&perline=9" alt="data"/>
+    </a>
+    </p>
+ 🧩 IDEs & Code Editors:
+ <p align="center">
+ <a href="https://skillicons.dev">
+   <img src="https://skillicons.dev/icons?i=idea,visualstudio,neovim,vim&perline=9" alt="IDEs"/>
+  </a>
+</p>
+ 🏗️ Infrastructure:
+   <p align="center">
+    <a href="https://skillicons.dev">
+     <img src="https://skillicons.dev/icons?i=docker,kubernetes,terraform,ansible&perline=9" alt="Infrastructure"/>
+    </a>
+   </p>
+ 👀 Observability:
+   <p align="center">
+    <a href="https://skillicons.dev">
+     <img src="https://skillicons.dev/icons?i=prometheus,grafana&perline=9" alt="Observability"/>
+    </a>
+   </p>
+ 📁 Frameworks:
   <p align="center">
-    <img src="https://skillicons.dev/icons?i=actix,fastapi,nextjs,nuxtjs,astro,react,svelte,vite,tailwind,tauri&perline=10" alt="Actix, FastAPI, Next.js, Nuxt, Astro, React, Svelte, Vite, Tailwind CSS, Tauri"/>
-    <br>
-    <img src="https://img.shields.io/badge/Axum-Rust%20web%20framework-b7410e" alt="Axum"/>
-    <img src="https://img.shields.io/badge/Tokio-Async%20runtime-000000" alt="Tokio"/>
-    <img src="https://img.shields.io/badge/SQLx-SQL%20toolkit-2f4858" alt="SQLx"/>
-    <img src="https://img.shields.io/badge/chi-Go%20router-00ADD8" alt="chi"/>
-    <img src="https://img.shields.io/badge/Connect-gRPC%20&%20HTTP-4b32c3" alt="Connect"/>
-    <img src="https://img.shields.io/badge/TanStack%20Start-React%20framework-ff4154" alt="TanStack Start"/>
-    <img src="https://img.shields.io/badge/SvelteKit-Svelte%20framework-ff3e00" alt="SvelteKit"/>
-    <img src="https://img.shields.io/badge/NativeScript-Mobile-65adf1" alt="NativeScript"/>
-  </p>
-
-  **🗃️ Data & messaging**
-  <p align="center">
-    <img src="https://skillicons.dev/icons?i=postgres,redis,kafka,cassandra,mongodb,elasticsearch&perline=9" alt="PostgreSQL, Redis, Kafka, Cassandra, MongoDB, Elasticsearch"/>
-    <br>
-    <img src="https://img.shields.io/badge/ClickHouse-analytics-ffcc01" alt="ClickHouse"/>
-    <img src="https://img.shields.io/badge/SurrealDB-multi--model-ff6b4a" alt="SurrealDB"/>
-    <img src="https://img.shields.io/badge/Buf-Protobuf%20tooling-4b32c3" alt="Buf"/>
-  </p>
-
-  **🏗️ Infrastructure & platform**
-  <p align="center">
-    <img src="https://skillicons.dev/icons?i=docker,kubernetes,terraform,ansible,cloudflare,linux&perline=9" alt="Docker, Kubernetes, Terraform, Ansible, Cloudflare, Linux"/>
-    <br>
-    <img src="https://img.shields.io/badge/S3-object%20storage-569a31" alt="S3"/>
-    <img src="https://img.shields.io/badge/Traefik-edge%20router-24a1c1" alt="Traefik"/>
-  </p>
-
-  **👀 Observability**
-  <p align="center">
-    <img src="https://skillicons.dev/icons?i=prometheus,grafana&perline=9" alt="Prometheus, Grafana"/>
-    <br>
-    <img src="https://img.shields.io/badge/OpenTelemetry-instrumentation-000000?logo=opentelemetry&logoColor=white" alt="OpenTelemetry"/>
-    <img src="https://img.shields.io/badge/Jaeger-tracing-60d0e4" alt="Jaeger"/>
-    <img src="https://img.shields.io/badge/Elastic%20Stack-logs%20&%20search-005571" alt="Elastic Stack"/>
-  </p>
-
-  **⚙️ Developer experience & delivery**
-  <p align="center">
-    <img src="https://skillicons.dev/icons?i=git,github,neovim,idea,vim&perline=9" alt="Git, GitHub, Neovim, IntelliJ IDEA, Vim"/>
-    <br>
-    <img src="https://img.shields.io/badge/mise-tool%20versions-6f42c1" alt="mise"/>
-    <img src="https://img.shields.io/badge/Task-task%20runner-29b6f6" alt="Task"/>
-    <img src="https://img.shields.io/badge/Git--Cliff-changelog%20generator-555555" alt="Git-Cliff"/>
-    <img src="https://img.shields.io/badge/Lefthook-git%20hooks-2f855a" alt="Lefthook"/>
-    <img src="https://img.shields.io/badge/GoReleaser-release%20automation-00ADD8" alt="GoReleaser"/>
-    <img src="https://img.shields.io/badge/cargo--release-Rust%20releases-b7410e" alt="cargo-release"/>
-    <img src="https://img.shields.io/badge/release--it-Node%20releases-43853d" alt="release-it"/>
-    <img src="https://img.shields.io/badge/uv-Python%20tooling-de5fe9" alt="uv"/>
-    <img src="https://img.shields.io/badge/Copier-project%20templates-5c6bc0" alt="Copier"/>
-    <img src="https://img.shields.io/badge/Renovate-dependency%20updates-1a1f6c" alt="Renovate"/>
-  </p>
+ <a href="https://skillicons.dev">
+   <img src="https://skillicons.dev/icons?i=actix,fastapi,react,svelte,tailwind,tauri&perline=10" alt="Frameworks"/>
+  </a>
+</p>
+⚙️ Utility:
+   <p align="center">
+ <a href="https://skillicons.dev">
+   <img src="https://skillicons.dev/icons?i=git,md,linux,vite,wasm&perline=9" alt="Utility"/>
+  </a>
+</p>
 </details>
 
 <details align="left">
