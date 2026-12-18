@@ -18,7 +18,10 @@
 </p>
 
 ## 📌 Pinned
-[![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=tiltful&repo=rusty-template&theme=dracula&bg_color=00000000)](https://github.com/tiltful/rusty-template)
+<p align="center">
+ <a href="https://github.com/tiltful/rusty-template"><img src="https://github-readme-stats.vercel.app/api/pin/?username=tiltful&repo=rusty-template&theme=dracula&bg_color=00000000" alt="rusty-template"/></a>
+ <a href="https://github.com/tiltful/go-template"><img src="https://github-readme-stats.vercel.app/api/pin/?username=tiltful&repo=go-template&theme=dracula&bg_color=00000000" alt="go-template"/></a>
+</p>
 
 ## [🖥 Projects](markdown/my_projects/main.md)
 ## [😈 Git Gists](https://gist.github.com/tiltful)
